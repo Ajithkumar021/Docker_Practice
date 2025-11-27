@@ -1,0 +1,14 @@
+# Docker installation steps on ubuntu
+
+sudo apt install docker.io
+sudo systemctl start docker
+sudo systemctl enable docker
+sudo docker --version
+sudo docker version
+
+# sudo usermod -aG docker $USER
+# exit
+# docekr version
+# docker version
+# docker run hello-world
+# docker ps -a
